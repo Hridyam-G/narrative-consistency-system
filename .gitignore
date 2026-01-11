@@ -1,0 +1,15 @@
+# Ignore heavy data and artifacts
+data/
+artifacts/
+
+# Ignore Virtual Environment (Crucial)
+venv/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore large/unnecessary files
+*.pkl
+*.index
+*.bin
